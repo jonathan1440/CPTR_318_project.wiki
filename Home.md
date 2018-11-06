@@ -24,3 +24,13 @@ Project pieces:
     6. Then make a pull request. That allows me to merge your code in with the master copy of the repository. 
 
 This process is very important to follow for purposes of readability/documentation and fault-finding.
+
+### Goal project timeline:
+
+    1. Complete Unity part by 11/12/18
+
+    2. Complete database part by 11/18/18
+
+    3. Complete protocol part by 11/25/18
+
+    4. Complete presentation for class by 11/28/18
