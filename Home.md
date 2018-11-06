@@ -7,3 +7,20 @@ Project pieces:
     2. Protocol connecting database with UI
 
     3. User Interface
+
+
+### Starting to work on the repo:
+
+    1. There are multiple ways to interface with GitHub, but I prefer to use GitHub Desktop. Download it.
+
+    2. Fork the repo
+
+    3. Clone the fork to your machine
+
+    4. For each feature (unique aspect of the project) you start the work on, make a new branch with a unique name related to that feature. Do this even if your feature involves only 1 or 2 commits. 
+
+    5. Once your feature is either finished or functional, merge your branch with the master branch.
+
+    6. Then make a pull request. That allows me to merge your code in with the master copy of the repository. 
+
+This process is very important to follow for purposes of readability/documentation and fault-finding.
